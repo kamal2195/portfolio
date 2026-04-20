@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+    <!-- FIX: Link to the style.css in the SAME folder -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Nav for the Back Button -->
+    <div class="top-nav">
+        <div class="nav-container">
+            <a href="../index.html" class="back-btn">← Back</a>
+        </div>
+    </div>
+
+    <!-- Centered Weather Card -->
+    <div class="weather-container">
+        <div class="search">
+            <input type="text" placeholder="enter city name" spellcheck="false">
+            <button>Search</button>
+        </div>
+
+        <h1>Local Weather</h1>
+        <!-- FIX: Valid placeholder URL with a size -->
+        
+        <h2 id="temp">24°C</h2>
+        <p id="condition">Clear in London</p>
+    </div>
+   
+
+    <script src="script.js"></script>
+</body>
+</html>

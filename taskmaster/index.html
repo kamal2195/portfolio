@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Master</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="task.css">
+    <style>
+body {
+    background: black !important;
+}
+</style>
+</head>
+<body>
+    <a href="../index.html" class="back-btn">← Back</a>
+    
+
+<div class="main-container">
+
+    <!-- TaskMaster (left) -->
+    <div class="card">
+        <h2>📝 Task Master</h2>
+
+        <div class="input-area"></div>
+
+        <div class="input-area">
+            <input type="text" id="task-input" placeholder="Add a task">
+
+            <select id="priority">
+                <option value="High"> High</option>
+                <option value="Medium"> Medium</option>
+                <option value="Low"> Low</option>
+            </select>
+
+            <input type="date" id="due-date">
+
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <ul id="task-list"></ul>
+    </div>
+
+    <!-- Stats Box (right) -->
+    <div class="stats-box">
+        <h3>📊 Task Stats</h3>
+        <p>Total Tasks: <span id="total">0</span></p>
+        <p>Completed: <span id="completed">0</span></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

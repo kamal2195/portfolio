@@ -1,0 +1,500 @@
+html {
+    scroll-behavior: smooth; /* Makes clicking "About" or "Work" glide down the page */
+}
+
+/* A simple fade-in animation for your project card */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.project-card {
+    animation: fadeInUp 0.8s ease-out;
+}
+/* 1. MODERN RESET: Removes browser default spacing and ensures consistent sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Includes padding in the total width/height */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #161515;
+    background-color: #f4f4f9;
+    margin: 0;
+    background: #1e1e1e;
+}
+
+/* 2. NAVIGATION: Using Flexbox to space out links */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+   
+    backdrop-filter: blur(12px);          /* The "Glass" effect */
+    -webkit-backdrop-filter: blur(12px);  /* For Safari support */
+ 
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+
+nav ul {
+    display: flex;
+    justify-content: center; /* Centers the navigation links */
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 50px;
+}
+
+nav ul li a {
+    color: rgb(45, 172, 204);
+    text-decoration: none;
+    font-weight: 200;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #3498db; /* Changes color when you hover over links */
+}
+
+/* 3. MAIN LAYOUT: Centers content and adds spacing */
+main {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 50px;
+    background: #f0ebeb;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Adds a subtle shadow for depth */
+}
+
+ h2 {
+    margin-bottom: 20px;
+    color: rgb(36, 147, 216);
+}
+
+/* 4. PROJECT CARDS: A professional look for your work */
+.project-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 5px;
+    background: #fafafa;
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px); /* Makes the card "lift" when hovered */
+}
+
+/* 5. FOOTER: Simple and centered */
+footer {
+    text-align: center;
+    padding: 2rem;
+   
+    color: #585454;
+    margin-top: 50px;
+}
+/* Dark Mode Styles */
+body.dark-theme {
+    background-color: #1a1a1a;
+    color: #f4f4f9;
+}
+
+body.dark-theme section, 
+body.dark-theme .project-card {
+    background-color: #2d2d2d;
+    color: #fff;
+    border-color: #444;
+}
+
+body.dark-theme header, 
+body.dark-theme footer {
+    background-color: #00000000;
+}
+
+/* RESPONSIVE STYLES */
+@media screen and (max-width: 768px) {
+    /* Stack navigation links vertically */
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding-top: 15px;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    /* Make main content fill the screen width */
+    main {
+        padding: 0 10px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    /* Ensure project cards take up full width on small screens */
+    .project-card {
+        margin-bottom: 20px;
+    }
+}
+.project-card {
+    background: #f1eded;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect: Lifts the card slightly */
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.view-project-btn {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}  
+
+    
+    .view-project-btn {
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+.view-project-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.4);
+    letter-spacing: 1px; /* Subtle high-end text spacing */
+}
+
+
+/* 1. Make the image container taller */
+.card-image {
+    width: 100%;
+    height: 320px;     /* Increased from 200px to 320px for more detail */
+    overflow: hidden;
+    border-top-left-radius: 10px;  /* Matches the card corners */
+    border-top-right-radius: 10px;
+}
+
+/* 2. Ensure the image fills the new height perfectly */
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This keeps the butterfly and clouds centered */
+    display: block;
+    transition: transform 0.5s ease; /* Prepares for a cool zoom effect later */
+}
+
+
+/* When you hover over the card, the image zooms in slightly */
+.project-card:hover .card-image img {
+    transform: scale(1.05); 
+}
+#contact-page {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.contact-methods {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.contact-card {
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 12px;
+    min-width: 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.social-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+.project-details {
+    list-style: none; /* Removes the dots */
+    padding: 0;
+    margin: 15px 0;
+    text-align: left; /* Keeps the details easy to read */
+    font-size: 14px;
+    color: #46c4eb;
+    line-height: 1.6;
+}
+
+.project-details li strong {
+    color: #46c4eb; /* Makes the "Challenge", "Solution" stand out */
+    font-weight: 600;
+}
+/* 1. Define the animation */
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* 2. Apply it to your project cards */
+.project-card {
+  /* This ensures the animation only plays when the card is in view */
+  view-timeline-name: --item-reveal;
+  view-timeline-axis: block;
+  animation: reveal linear both;
+  animation-timeline: --item-reveal;
+  animation-range: entry 10% cover 30%;
+}
+/* Ensure the navigation container is a flexbox */
+/* Ensure the parent is a flexbox */
+.nav-container {
+   display: flex;
+    justify-content: space-between; /* Spreads Logo, Links, and Button out */
+    align-items: center;            /* Centers them vertically */
+    padding: 10px 20px;
+    
+    margin-top: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/* Make the list of links stay together */
+.nav-links {
+    display: flexbox;
+    list-style: none;
+    gap: 20px;
+    margin: 0 auto; /* This centers the links specifically */
+}
+
+/* Push the button to the absolute right */
+.mode-btn {
+    /* 1. The Shape: Standard Rectangle */
+    padding: 10px 20px;       /* 10px top/bottom, 20px left/right */
+    border-radius: 6px;       /* Modern "soft" square corners */
+    
+    /* 2. The Size: Make it feel significant */
+    font-size: 1.rem;        /* Makes the icon/text bigger */
+    min-width: 100px;         /* Ensures it's not too tiny */
+    
+    /* 3. The Look: Professional & Uniform */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    
+    /* 4. Colors */
+    background-color: #f0f0f0; 
+    border: 1px solid #ccc;
+    color: #333;
+    
+    /* 5. Clean up any accidental oval styles */
+    height: auto;             /* Removes fixed height */
+    width: auto;              /* Removes fixed width */
+}
+.project-card a {
+    color: #00aaff; /* Or any light color you prefer */
+    text-decoration: none;
+}
+.back-btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* This makes the "Back" link look like a professional black button */
+.back-btn {
+    display: inline-block;
+    background-color: #2e2c2c; /* Solid Black */
+    color: #ffffff !important; /* White text */
+    padding: 10px 20px;
+    margin: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    border: 1px solid #333;
+    transition: background 0.3s;
+}
+
+.back-btn:hover {
+    background-color: #333333; /* Dark Grey on hover */
+}
+
+/* This makes your project cards lift up when you mouse over them */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ===== CONTACT PAGE ===== */
+
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+    margin: 0;            /* removes outside gap */
+    min-height: 100vh;    /* fills full screen */
+    color: rgb(236, 227, 227);
+    font-size: x-large;
+    background-color:  rgb(32, 30, 30);
+    margin-top: 0;
+    background: #1e1e1e;
+    
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    ;
+    
+}
+
+.contact-card {
+    width: auto;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    height: 100%;
+    
+    
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(0,198,255,0.6);
+    
+}
+.contact p {
+    margin-bottom: 40px;  /* increase gap here */
+    
+}
+.icon-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+}
+
+.icon-title img {
+    width: 20px;
+}
+
+
+.contact-card {
+    padding: 25px;
+}
+.contact-form {
+    margin-top: 40px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    
+    
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #00c6ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    
+}
+
+.contact-form button:hover {
+    background: #1e293b;
+}
+.container {
+    margin-top: auto;
+}
+.contact-page header,
+.contact-page footer {
+    display: none;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background: #e4dcdc;
+}
+.back-btn {
+    margin: 0;
+}
+.contact-page section {
+    margin-bottom: 0;
+}
+body.contact-page {
+    margin: 0;
+    background: #1e1e1e;
+}
+.top-nav {
+    background: transparent;
+}
+.contact-page section {
+    background: transparent !important;
+}
