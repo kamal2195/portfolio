@@ -1,4 +1,4 @@
-const apiKey = "99bc521583b0976b08b1b74107f518b5";
+
 const apiUrl = "https://api.openweathermap.org/data/2.5/weather?q=";
 
 const searchBox = document.querySelector(".search input");
